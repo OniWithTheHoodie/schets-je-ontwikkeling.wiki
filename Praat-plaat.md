@@ -74,8 +74,9 @@
 <details>
 <summary>Praat Plaat 4</summary>
 
-* Waar liggen kansen, waar heb je zin in?
-Stage tot een Baan Kans goed worden in Javascript
+**Waar liggen kansen, waar heb je zin in?**
+* Stage met hoop op een Baan
+* goed worden in Javascript
 
 ![PraatPlaat4](https://github.com/OniWithTheHoodie/schets-je-ontwikkeling/assets/144009897/91f4cb83-85d1-4979-827a-2d5ad66ab93d)
 
